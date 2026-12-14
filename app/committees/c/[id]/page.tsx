@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { CommitteesShell } from '@/components/committees/committees-shell'
 import { CommitteeRoster } from '@/components/committees/committee-roster'
+import { JsonLd } from '@/components/json-ld'
 import {
   chamberLabel,
   getCommittee,
@@ -10,6 +11,7 @@ import {
   getLeadership,
   issuesForCommittee,
 } from '@/lib/committees/roster'
+import { breadcrumbJsonLd, pageMetadata } from '@/lib/seo'
 import { topics } from '@/lib/types'
 
 type Props = { params: Promise<{ id: string }> }
@@ -24,10 +26,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!committee) return { title: 'Committee not found | LibertyIQ' }
   const lead = getLeadership(id)
   const chair = lead.chair ? ` Chair: ${lead.chair.member.name}.` : ''
-  return {
-    title: `${chamberLabel(committee.type)} ${committee.shortName} | LibertyIQ`,
-    description: `${committee.name} roster, ${congressWord()} Congress.${chair} Majority/minority members and subcommittees.`,
-  }
+  return pageMetadata({
+    path: `/committees/c/${id}`,
+    title: `${committee.shortName} (${chamberLabel(committee.type)}) | LibertyIQ`,
+    description: `${committee.name} — ${congressWord()} Congress roster, leadership, and subcommittees on LibertyIQ.${chair}`,
+    ogImage: `/committees/c/${id}/opengraph-image`,
+    ogImageAlt: `${committee.shortName} committee roster`,
+  })
 }
 
 function congressWord() {
@@ -41,7 +46,15 @@ export default async function CommitteePage({ params }: Props) {
 
   const related = issuesForCommittee(id)
 
+  const breadcrumbs = breadcrumbJsonLd([
+    { name: 'Home', path: '/' },
+    { name: 'Committees', path: '/committees' },
+    { name: committee.shortName, path: `/committees/c/${id}` },
+  ])
+
   return (
+  <>
+    <JsonLd data={breadcrumbs} />
     <CommitteesShell
       kicker={`${chamberLabel(committee.type)} · ${committee.id}`}
       title={committee.shortName}
@@ -77,5 +90,6 @@ export default async function CommitteePage({ params }: Props) {
         </section>
       ) : null}
     </CommitteesShell>
+  </>
   )
 }

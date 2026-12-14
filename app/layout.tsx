@@ -38,7 +38,6 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://libertyiq.org',
     siteName: 'LibertyIQ',
     title: 'LibertyIQ — Conservative Worldviews Library',
     description:

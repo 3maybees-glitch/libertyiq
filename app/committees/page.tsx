@@ -3,12 +3,14 @@ import type { Metadata } from 'next'
 import { CommitteesShell } from '@/components/committees/committees-shell'
 import { CommitteesDirectory } from '@/components/committees/committees-directory'
 import { getCongress, getGeneratedAt, formatUpdated } from '@/lib/committees/roster'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMetadata({
+  path: '/committees',
   title: 'Congressional Committees | LibertyIQ',
   description:
-    '119th Congress committee roster mapped to LibertyIQ issues — who sits where, who holds the gavel, and which panels actually mark up the bills you debate.',
-}
+    '119th Congress committees mapped to LibertyIQ issues: rosters, gavels, and the panels that mark up the bills you debate.',
+})
 
 export default function CommitteesPage() {
   const congress = getCongress()

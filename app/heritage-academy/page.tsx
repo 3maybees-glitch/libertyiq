@@ -5,26 +5,16 @@ import { ArrowLeft, Download, ExternalLink } from 'lucide-react'
 import { HeritageAcademyApplyButtons } from '@/components/heritage-academy-ad'
 import { Button } from '@/components/ui/button'
 import { HERITAGE_ACADEMY, heritageExternalRel } from '@/lib/heritage-academy'
+import { pageMetadata } from '@/lib/seo'
 
-export const metadata: Metadata = {
-  title: 'Heritage Academy — Official Flyer | LibertyIQ',
+export const metadata: Metadata = pageMetadata({
+  path: '/heritage-academy',
+  title: 'Heritage Academy Flyer | LibertyIQ',
   description:
-    'Official Heritage Foundation flyer: Heritage Academy is an online public policy fellowship. heritage.org/heritage-academy',
-  alternates: { canonical: '/heritage-academy' },
-  openGraph: {
-    title: 'Heritage Academy — An online public policy fellowship',
-    description: 'Official Heritage Foundation materials for Heritage Academy. heritage.org/heritage-academy',
-    url: 'https://libertyiq.org/heritage-academy',
-    images: [
-      {
-        url: '/heritage-academy/og.jpg',
-        width: 1200,
-        height: 630,
-        alt: 'Heritage Academy official flyer',
-      },
-    ],
-  },
-}
+    'Official Heritage Foundation flyer for Heritage Academy, an online public policy fellowship. Apply at heritage.org/heritage-academy.',
+  ogImage: '/heritage-academy/og.jpg',
+  ogImageAlt: 'Heritage Academy official flyer',
+})
 
 export default function HeritageAcademyPage() {
   const applyHref = HERITAGE_ACADEMY.applyUrl
