@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { ExternalLink } from 'lucide-react'
 import { CommitteesShell } from '@/components/committees/committees-shell'
+import { JsonLd } from '@/components/json-ld'
 import { PartyPill } from '@/components/committees/member-row'
 import {
   chamberLabel,
@@ -15,6 +16,7 @@ import {
   partyName,
   titleLabel,
 } from '@/lib/committees/roster'
+import { absoluteUrl, breadcrumbJsonLd, pageMetadata, personJsonLd } from '@/lib/seo'
 import { topics } from '@/lib/types'
 
 type Props = { params: Promise<{ bioguide: string }> }
@@ -28,11 +30,20 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const member = getMember(bioguide)
   if (!member) return { title: 'Member not found | LibertyIQ' }
   const standing = getMemberAssignments(bioguide).filter((a) => !a.committee.parentId)
-  const names = standing.map((a) => a.committee.shortName).join('; ')
-  return {
-    title: `${member.name} committees | LibertyIQ`,
-    description: `${memberCitation(member)} — ${partyName(member.party)}. Committees: ${names || 'none listed'}.`,
-  }
+  const names = standing
+    .slice(0, 4)
+    .map((a) => a.committee.shortName)
+    .join(', ')
+  const more = standing.length > 4 ? ` +${standing.length - 4} more` : ''
+  const role = member.chamber === 'house' ? 'Representative' : 'Senator'
+  return pageMetadata({
+    path: `/committees/m/${bioguide}`,
+    title: `${member.name} (${role}) | LibertyIQ`,
+    description: `${memberCitation(member)} — ${partyName(member.party)}. Committee assignments: ${names || 'none listed'}${more}.`,
+    ogImage: `/committees/m/${bioguide}/opengraph-image`,
+    ogImageAlt: `${member.name} — Congress committees`,
+    openGraphType: 'profile',
+  })
 }
 
 export default async function MemberPage({ params }: Props) {
@@ -49,7 +60,25 @@ export default async function MemberPage({ params }: Props) {
     for (const topic of issuesForCommittee(a.committee.id)) issueIds.add(topic.topicId)
   }
 
+  const jobTitle = member.chamber === 'house' ? 'U.S. Representative' : 'U.S. Senator'
+  const memberUrl = absoluteUrl(`/committees/m/${member.id}`)
+  const structured = [
+    breadcrumbJsonLd([
+      { name: 'Home', path: '/' },
+      { name: 'Committees', path: '/committees' },
+      { name: member.name, path: `/committees/m/${member.id}` },
+    ]),
+    personJsonLd({
+      name: member.name,
+      url: memberUrl,
+      jobTitle,
+      description: `${partyName(member.party)} · ${memberCitation(member)}`,
+    }),
+  ]
+
   return (
+  <>
+    <JsonLd data={structured} />
     <CommitteesShell
       kicker={`${member.chamber === 'house' ? 'Representative' : 'Senator'} · ${member.id}`}
       title={member.name}
@@ -156,5 +185,6 @@ export default async function MemberPage({ params }: Props) {
         </section>
       ) : null}
     </CommitteesShell>
+  </>
   )
 }

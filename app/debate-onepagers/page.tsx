@@ -3,11 +3,15 @@ import { ArrowLeft, FileDown } from 'lucide-react'
 import { debateOnePagers } from '@/lib/debate-onepagers'
 import { Button } from '@/components/ui/button'
 
-export const metadata = {
+import type { Metadata } from 'next'
+import { pageMetadata } from '@/lib/seo'
+
+export const metadata: Metadata = pageMetadata({
+  path: '/debate-onepagers',
   title: 'Debate One-Pagers | LibertyIQ',
   description:
-    'Printable one-page talking points for every LibertyIQ issue — acronym paths and They say → You say counters.',
-}
+    'Printable one-page talking points for each LibertyIQ issue: acronym paths and They say → You say counters for live debate.',
+})
 
 export default function DebateOnePagersPage() {
   return (

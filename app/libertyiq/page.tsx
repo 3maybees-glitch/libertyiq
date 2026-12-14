@@ -1,10 +1,14 @@
-import { topics } from '@/lib/types';
-import { LibertyIQClient } from './LibertyIQClient';
+import type { Metadata } from 'next'
+import { topics } from '@/lib/types'
+import { pageMetadata } from '@/lib/seo'
+import { LibertyIQClient } from './LibertyIQClient'
 
-export const metadata = {
-  title: 'LibertyIQ Dashboard | Test Your Knowledge',
-  description: 'Track your quiz progress and advance through the ranks on every conservative topic.',
-};
+export const metadata: Metadata = pageMetadata({
+  path: '/libertyiq',
+  title: 'LibertyIQ Quizzes & Ranks | LibertyIQ',
+  description:
+    'Track quiz progress on every issue, earn ranks from Intern to Chief Strategist, and unlock medium and hard levels with a pass.',
+})
 
 export default function LibertyIQPage() {
   return <LibertyIQClient topics={topics} />;
