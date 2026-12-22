@@ -1,0 +1,1082 @@
+{
+  "presidents": [
+    {
+      "num": 1,
+      "name": "George Washington",
+      "years": "1789–1797",
+      "party": "Nonpartisan",
+      "badge": "nonpartisan",
+      "profile": "Constitutional nationalist who avoided formal party affiliation while generally aligning with Federalist treasury and national-credit policies; emphasized institutional precedent, executive restraint, and foreign neutrality.",
+      "policies": [
+        {
+          "title": "First Bank of the United States (1791)",
+          "description": "Signed Alexander Hamilton's charter creating a national bank and federal assumption of state Revolutionary War debts to establish public credit."
+        },
+        {
+          "title": "Neutrality Proclamation & Jay Treaty (1793–1795)",
+          "description": "Kept the young republic out of European wars between Britain and France and resolved lingering Anglo-American commercial and border disputes."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Nonpartisan / National Union",
+      "partySystem": 1
+    },
+    {
+      "num": 2,
+      "name": "John Adams",
+      "years": "1797–1801",
+      "party": "Federalist",
+      "badge": "federalist",
+      "profile": "Strong-executive Federalist favoring commercial defense and constitutional order, yet independent of Alexander Hamilton's High Federalist wing; prioritized diplomatic settlement over full-scale war with France.",
+      "policies": [
+        {
+          "title": "Alien and Sedition Acts (1798)",
+          "description": "Signed wartime security statutes extending naturalization periods and criminalizing certain false or malicious criticisms of federal officials, sparking intense constitutional debate."
+        },
+        {
+          "title": "Convention of 1800 (Treaty of Mortefontaine)",
+          "description": "Defied hawkish members of his own party by sending peace envoys to France, ending the undeclared naval Quasi-War."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Federalist",
+      "partySystem": 1
+    },
+    {
+      "num": 3,
+      "name": "Thomas Jefferson",
+      "years": "1801–1809",
+      "party": "Democratic-Republican",
+      "badge": "demrep",
+      "profile": "Agrarian strict-constructionist favoring limited federal spending, states' rights, and yeoman democracy, though pragmatic in exercising broad executive power for national expansion and maritime defense.",
+      "policies": [
+        {
+          "title": "Louisiana Purchase (1803)",
+          "description": "Acquired roughly 828,000 square miles from France for $15 million, doubling U.S. territory despite his own doubts about explicit constitutional authority."
+        },
+        {
+          "title": "Embargo Act of 1807",
+          "description": "Halted U.S. exports to pressure Britain and France to respect neutral shipping rights, demonstrating expansive federal commercial regulation."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic-Republican",
+      "partySystem": 1
+    },
+    {
+      "num": 4,
+      "name": "James Madison",
+      "years": "1809–1817",
+      "party": "Democratic-Republican",
+      "badge": "demrep",
+      "profile": "Entered office as a Jeffersonian strict constructionist, but wartime fiscal and logistical strains during the War of 1812 moved him toward accepting national banking and moderate protective tariffs.",
+      "policies": [
+        {
+          "title": "War of 1812 & Treaty of Ghent (1812–1815)",
+          "description": "Asked Congress to declare war over British impressment of American sailors and maritime restrictions, ultimately concluding peace on status-quo borders."
+        },
+        {
+          "title": "Second Bank of the United States & Tariff of 1816",
+          "description": "Signed the 20-year national bank charter and the first explicitly protective tariff to stabilize postwar currency and domestic manufacturing."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic-Republican",
+      "partySystem": 1
+    },
+    {
+      "num": 5,
+      "name": "James Monroe",
+      "years": "1817–1825",
+      "party": "Democratic-Republican",
+      "badge": "demrep",
+      "profile": "Presided over the 'Era of Good Feelings' as Federalist opposition faded; blended Jeffersonian constitutional caution on federal road-building with assertive hemispheric diplomacy and sectional compromise.",
+      "policies": [
+        {
+          "title": "Missouri Compromise (1820)",
+          "description": "Signed legislation admitting Missouri as a slave state and Maine as a free state while prohibiting slavery north of the 36°30' parallel in the Louisiana Territory."
+        },
+        {
+          "title": "Monroe Doctrine (1823)",
+          "description": "Declared the Western Hemisphere closed to new European colonization while affirming U.S. non-interference in existing European affairs."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic-Republican",
+      "partySystem": 1
+    },
+    {
+      "num": 6,
+      "name": "John Quincy Adams",
+      "years": "1825–1829",
+      "party": "Democratic-Republican (Nat. Rep.)",
+      "badge": "demrep",
+      "profile": "National Republican nationalist who advocated an active federal role in infrastructure, science, education, and protective tariffs ('American System'), encountering stiff resistance from emerging Jacksonian coalitions.",
+      "policies": [
+        {
+          "title": "Chesapeake and Ohio Canal & Internal Improvements",
+          "description": "Secured federal subscriptions for canals, turnpikes, and river surveys to knit regional markets together, despite congressional skepticism."
+        },
+        {
+          "title": "Tariff of 1828",
+          "description": "Signed a steep protective tariff crafted amid partisan maneuvering that pleased northern manufacturers while provoking southern 'Nullification' protests."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic-Republican",
+      "partySystem": 1
+    },
+    {
+      "num": 7,
+      "name": "Andrew Jackson",
+      "years": "1829–1837",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Founder of Jacksonian Democracy: combined populist hostility toward national banking and entrenched economic elites with forceful assertions of executive authority and federal Union supremacy.",
+      "policies": [
+        {
+          "title": "Bank Veto & Deposit Removal (1832–1833)",
+          "description": "Vetoed recharter of the Second Bank of the United States as an unconstitutional monopoly and shifted federal funds to state-chartered banks."
+        },
+        {
+          "title": "Indian Removal Act (1830) & Nullification Crisis (1832–1833)",
+          "description": "Enforced the forced relocation of Southeastern Native nations west of the Mississippi while threatening federal force to uphold tariff law against South Carolina nullifiers."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic",
+      "partySystem": 2
+    },
+    {
+      "num": 8,
+      "name": "Martin Van Buren",
+      "years": "1837–1841",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Orthodox Jacksonian Democrat committed to hard-money fiscal restraint and non-intervention during economic downturns, believing federal relief exceeded constitutional bounds.",
+      "policies": [
+        {
+          "title": "Independent Treasury Act (1840)",
+          "description": "Established federal sub-treasuries to hold government revenues in gold and silver specie rather than depositing public funds in private banks."
+        },
+        {
+          "title": "Aroostook War Diplomacy (1839)",
+          "description": "Dispatched General Winfield Scott to defuse an armed border standoff between Maine and British New Brunswick, paving the way for peaceful settlement."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic",
+      "partySystem": 2
+    },
+    {
+      "num": 9,
+      "name": "William Henry Harrison",
+      "years": "1841 (31 days)",
+      "party": "Whig",
+      "badge": "whig",
+      "profile": "Whig constitutionalist who rejected Jacksonian executive dominance; during his 31-day tenure before dying of illness, he articulated a philosophy of legislative supremacy and party-guided economic modernization.",
+      "policies": [
+        {
+          "title": "Inaugural Pledge of Executive Restraint (March 1841)",
+          "description": "Delivered the longest inaugural address in U.S. history, pledging a single term, minimal use of the presidential veto, and deference to Congress on domestic legislation."
+        },
+        {
+          "title": "Call for a Special Congressional Session (March 1841)",
+          "description": "Issued a proclamation convening the 27th Congress early to repeal the Independent Treasury and enact the Whig economic program of national banking and tariff reform."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Whig",
+      "partySystem": 2
+    },
+    {
+      "num": 10,
+      "name": "John Tyler",
+      "years": "1841–1845",
+      "party": "Whig (expelled 1841)",
+      "badge": "whig",
+      "profile": "Southern states'-rights strict constructionist placed on the Whig ticket for regional balance; broke completely with congressional Whigs over national banking and governed as an independent executive.",
+      "policies": [
+        {
+          "title": "Vetoes of National Bank Bills (1841)",
+          "description": "Twice vetoed Whig legislation to charter a new national bank, triggering the mass resignation of his cabinet and his formal expulsion from the Whig Party."
+        },
+        {
+          "title": "Joint Resolution Annexing Texas (1845)",
+          "description": "Pushed through the annexation of the Republic of Texas via congressional joint resolution in his final days in office after an earlier treaty failed in the Senate."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Whig",
+      "partySystem": 2
+    },
+    {
+      "num": 11,
+      "name": "James K. Polk",
+      "years": "1845–1849",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Disciplined Jacksonian Democrat who paired traditional Democratic low-tariff and hard-money orthodoxy with aggressive continental expansion ('Manifest Destiny').",
+      "policies": [
+        {
+          "title": "Walker Tariff & Independent Treasury Restoration (1846)",
+          "description": "Lowered import duties substantially on a revenue-focused basis and permanently re-established the Independent Treasury system."
+        },
+        {
+          "title": "Oregon Treaty & Mexican-American War (1846–1848)",
+          "description": "Negotiated the 49th-parallel Oregon boundary with Britain and prosecuted the war with Mexico, acquiring California and the American Southwest via the Treaty of Guadalupe Hidalgo."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic",
+      "partySystem": 2
+    },
+    {
+      "num": 12,
+      "name": "Zachary Taylor",
+      "years": "1849–1850",
+      "party": "Whig",
+      "badge": "whig",
+      "profile": "Career military officer with few prior partisan commitments; though a Southern slaveholder, he leaned toward Unionist firmness and resisted extending slavery into newly acquired western territories.",
+      "policies": [
+        {
+          "title": "Support for Free-State Admission of California & New Mexico (1849–1850)",
+          "description": "Urged territories to draft state constitutions directly and bypass territorial slavery debates, alarming pro-slavery Southern leaders."
+        },
+        {
+          "title": "Clayton–Bulwer Treaty (1850)",
+          "description": "Negotiated an agreement with Great Britain pledging joint neutrality and non-colonization regarding any future Central American interoceanic canal."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Whig",
+      "partySystem": 2
+    },
+    {
+      "num": 13,
+      "name": "Millard Fillmore",
+      "years": "1850–1853",
+      "party": "Whig",
+      "badge": "whig",
+      "profile": "Northern conservative Whig who prioritized sectional compromise and preservation of the Union above anti-slavery agitation, a stance that fractured his party's northern base.",
+      "policies": [
+        {
+          "title": "Compromise of 1850 & Fugitive Slave Act",
+          "description": "Signed the five-bill sectional package admitting California as a free state while strictly enforcing the controversial federal Fugitive Slave Act."
+        },
+        {
+          "title": "Perry Expedition to Japan (1852–1853)",
+          "description": "Dispatched Commodore Matthew Perry's naval squadron to open diplomatic and commercial relations with Tokugawa Japan."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Whig",
+      "partySystem": 2
+    },
+    {
+      "num": 14,
+      "name": "Franklin Pierce",
+      "years": "1853–1857",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Northern 'Doughface' Democrat who embraced states' rights, low tariffs, and pro-Southern sectional accommodation as the path to national unity, inadvertently accelerating partisan collapse.",
+      "policies": [
+        {
+          "title": "Kansas–Nebraska Act (1854)",
+          "description": "Signed legislation repealing the Missouri Compromise line in favor of 'popular sovereignty,' sparking violent conflict in 'Bleeding Kansas' and catalyzing the Republican Party's birth."
+        },
+        {
+          "title": "Gadsden Purchase (1853–1854)",
+          "description": "Acquired nearly 30,000 square miles of southern Arizona and New Mexico from Mexico to facilitate a southern transcontinental rail route."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic",
+      "partySystem": 2
+    },
+    {
+      "num": 15,
+      "name": "James Buchanan",
+      "years": "1857–1861",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Strict-constructionist Northern Democrat who sympathized with Southern legal arguments on slavery and held that while secession was illegal, the federal government lacked constitutional power to coerce seceding states.",
+      "policies": [
+        {
+          "title": "Support for the Pro-Slavery Lecompton Constitution (1857–1858)",
+          "description": "Backed admitting Kansas under a contested pro-slavery charter, splitting Northern and Southern Democrats."
+        },
+        {
+          "title": "Response to the Secession Winter (1860–1861)",
+          "description": "Maintained federal ownership of Fort Sumter but declined to use military force against the seven Deep South states that seceded before March 1861."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Democratic",
+      "partySystem": 3
+    },
+    {
+      "num": 16,
+      "name": "Abraham Lincoln",
+      "years": "1861–1865",
+      "party": "Republican (Nat. Union 1864)",
+      "badge": "republican",
+      "profile": "Founding-era Republican who blended former Whig economic nationalism (tariffs, internal improvements, national banking) with moral and constitutional opposition to slavery's expansion, ultimately embracing emancipation and expansive wartime federal power.",
+      "policies": [
+        {
+          "title": "Emancipation Proclamation (1863) & 13th Amendment",
+          "description": "Issued the wartime executive order freeing enslaved people in rebelling states and championed congressional passage of the constitutional amendment abolishing slavery nationwide."
+        },
+        {
+          "title": "Homestead, Pacific Railway & National Banking Acts (1862–1864)",
+          "description": "Transformed the federal economic role by granting western settler lands, financing the transcontinental railroad, and creating a uniform national currency."
+        }
+      ],
+      "eraId": "era1",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 17,
+      "name": "Andrew Johnson",
+      "years": "1865–1869",
+      "party": "National Union / Democratic",
+      "badge": "nonpartisan",
+      "profile": "Southern War Democrat elected on Lincoln's 1864 National Union ticket; combined fierce Jacksonian Unionism with rigid states'-rights opposition to federal civil-rights enforcement and congressional Reconstruction.",
+      "policies": [
+        {
+          "title": "Presidential Reconstruction Pardons & Vetoes (1865–1866)",
+          "description": "Issued broad amnesties to former Confederates and vetoed the Freedmen's Bureau extension and Civil Rights Act of 1866 (both overridden by Congress)."
+        },
+        {
+          "title": "Tenure of Office Act Clash & Impeachment (1868)",
+          "description": "Dismissed Secretary of War Edwin Stanton in defiance of Congress, leading to the first presidential impeachment; acquitted in the Senate by one vote."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Nonpartisan / National Union",
+      "partySystem": 3
+    },
+    {
+      "num": 18,
+      "name": "Ulysses S. Grant",
+      "years": "1869–1877",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Stalwart-era Republican committed to hard-money sound currency, federal enforcement of Reconstruction civil rights, and reconciliation through constitutional equality, though his administration struggled with patronage scandals.",
+      "policies": [
+        {
+          "title": "Enforcement Acts & Department of Justice (1870–1871)",
+          "description": "Created the Justice Department and deployed federal marshals and troops under the Ku Klux Klan Act to suppress racial terror and protect Black voting rights."
+        },
+        {
+          "title": "Specie Resumption Act (1875)",
+          "description": "Vetoed inflationary 'greenback' expansion and signed legislation restoring gold convertibility for U.S. paper currency."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 19,
+      "name": "Rutherford B. Hayes",
+      "years": "1877–1881",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Moderate Gilded Age Republican advocating hard-money orthodoxy, merit-based civil-service reform, and sectional pacification after the disputed 1876 election.",
+      "policies": [
+        {
+          "title": "Withdrawal of Federal Reconstruction Troops (1877)",
+          "description": "Ended remaining federal military protection of Republican state governments in South Carolina and Louisiana, marking the formal close of Reconstruction."
+        },
+        {
+          "title": "Civil Service Reform & Great Railroad Strike (1877)",
+          "description": "Issued an executive order barring federal employees from partisan management and deployed federal troops to restore rail operations during the 1877 strike."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 20,
+      "name": "James A. Garfield",
+      "years": "1881",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Half-Breed Republican reformer who championed executive independence from Senate patronage machines, sound currency, and federal support for public education before his assassination.",
+      "policies": [
+        {
+          "title": "New York Custom House Confrontation (1881)",
+          "description": "Nominated reformer William H. Robertson as Collector of the Port of New York over the fierce objections of Stalwart leader Senator Roscoe Conkling, asserting presidential appointment authority."
+        },
+        {
+          "title": "Star Route Postal Fraud Investigation (1881)",
+          "description": "Authorized Postmaster General Thomas James to investigate and prosecute a multi-million-dollar kickback ring involving western mail-delivery contracts."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 21,
+      "name": "Chester A. Arthur",
+      "years": "1881–1885",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Former Stalwart patronage operative who surprised contemporaries by governing as an independent civil-service reformer and naval modernizer while maintaining Republican protective-tariff principles.",
+      "policies": [
+        {
+          "title": "Pendleton Civil Service Reform Act (1883)",
+          "description": "Signed landmark legislation establishing competitive merit exams for federal jobs and creating the bipartisan Civil Service Commission."
+        },
+        {
+          "title": "Naval Modernization & Chinese Exclusion Act (1882–1883)",
+          "description": "Initiated the steel 'New Navy' cruiser program and, after vetoing an initial 20-year ban, signed a 10-year federal restriction on Chinese labor immigration."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 22,
+      "name": "Grover Cleveland (1st Term)",
+      "years": "1885–1889",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Classical-liberal 'Bourbon Democrat' committed to gold-standard sound money, low tariffs, strict fiscal frugality, and opposition to both corporate subsidies and federal welfare.",
+      "policies": [
+        {
+          "title": "Interstate Commerce Act (1887)",
+          "description": "Signed the first federal statute regulating private industry, creating the Interstate Commerce Commission to curb discriminatory railroad rates."
+        },
+        {
+          "title": "Texas Seed Bill Veto & Tariff Message (1887)",
+          "description": "Vetoed drought relief for Texas farmers on strict-constructionist grounds and devoted his entire 1887 annual message to demanding protective-tariff reductions."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Democratic",
+      "partySystem": 3
+    },
+    {
+      "num": 23,
+      "name": "Benjamin Harrison",
+      "years": "1889–1893",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Economic-nationalist Republican supporting high protective tariffs, veterans' pensions, and active federal commercial policy, paired with early antitrust and conservation measures.",
+      "policies": [
+        {
+          "title": "Sherman Antitrust Act & McKinley Tariff (1890)",
+          "description": "Signed the foundational federal statute prohibiting monopolistic restraints of trade alongside the highest peacetime protective tariff to date."
+        },
+        {
+          "title": "Forest Reserve Act (1891)",
+          "description": "Used new statutory authority to set aside over 13 million acres of federal timberland, laying the groundwork for the National Forest System."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 3
+    },
+    {
+      "num": 24,
+      "name": "Grover Cleveland (2nd Term)",
+      "years": "1893–1897",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Maintained uncompromising Bourbon Democratic gold-standard orthodoxy and limited-government restraint amid the severe Panic of 1893, alienating the rising agrarian-populist silver wing of his own party.",
+      "policies": [
+        {
+          "title": "Repeal of the Sherman Silver Purchase Act (1893)",
+          "description": "Secured congressional repeal of silver-buying mandates to defend U.S. gold reserves during the depression, deepening the rift with Bryanite Democrats."
+        },
+        {
+          "title": "Pullman Strike Federal Intervention (1894)",
+          "description": "Obtained a federal injunction and sent U.S. Army troops to Chicago to keep interstate mail trains moving, breaking the nationwide railway strike."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Democratic",
+      "partySystem": 3
+    },
+    {
+      "num": 25,
+      "name": "William McKinley",
+      "years": "1897–1901",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Architect of the Fourth Party System's pro-industry Republican coalition: paired high protective tariffs and the formal gold standard with outward-looking commercial and strategic expansion.",
+      "policies": [
+        {
+          "title": "Dingley Tariff (1897) & Gold Standard Act (1900)",
+          "description": "Raised protective duties and legally anchored the U.S. dollar exclusively to gold, settling the decades-long bimetallism debate."
+        },
+        {
+          "title": "Spanish-American War & Open Door Policy (1898–1900)",
+          "description": "Led the U.S. to victory over Spain—acquiring Puerto Rico, Guam, and the Philippines—and articulated the Open Door policy for equal commercial access in China."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 26,
+      "name": "Theodore Roosevelt",
+      "years": "1901–1909",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Progressive Republican champion of the 'Square Deal' and assertive 'stewardship' presidency; sought to preserve industrial capitalism through federal antitrust enforcement, consumer protection, and public-lands conservation.",
+      "policies": [
+        {
+          "title": "Northern Securities Case & Hepburn Act (1902–1906)",
+          "description": "Revived the Sherman Antitrust Act to break up a major railroad holding monopoly and empowered the ICC to set maximum rail rates."
+        },
+        {
+          "title": "Pure Food and Drug Act & Conservation Reserves (1906)",
+          "description": "Signed foundational federal food-safety laws and protected roughly 230 million acres as national forests, parks, and wildlife refuges."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 27,
+      "name": "William Howard Taft",
+      "years": "1909–1913",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Constitutional-jurist Republican who favored rule-of-law judicial remedies over broad executive discretion; actually pursued more antitrust suits than Roosevelt yet alienated Progressives over tariff and conservation disputes.",
+      "policies": [
+        {
+          "title": "Standard Oil & American Tobacco Antitrust Breakups (1911)",
+          "description": "Oversaw roughly 80 federal antitrust prosecutions, culminating in landmark Supreme Court dissolutions of major industrial trusts."
+        },
+        {
+          "title": "Payne–Aldrich Tariff (1909) & 16th Amendment Support",
+          "description": "Signed a tariff bill that disappointed low-tariff reformers while backing ratification of the federal income-tax amendment and corporate excise tax."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 28,
+      "name": "Woodrow Wilson",
+      "years": "1913–1921",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Progressive Democrat ('New Freedom') who expanded federal economic institutions—central banking, antitrust, and lower tariffs—while exercising sweeping wartime controls and internationalist diplomacy; simultaneously oversaw federal workplace segregation.",
+      "policies": [
+        {
+          "title": "Federal Reserve Act (1913) & Clayton Antitrust Act (1914)",
+          "description": "Created the modern decentralized U.S. central banking system, established the Federal Trade Commission, and strengthened antitrust and labor-exemption rules."
+        },
+        {
+          "title": "World War I Mobilization & Fourteen Points (1917–1919)",
+          "description": "Directed wartime industrial coordination and championed the League of Nations at Versailles, though the Senate rejected U.S. entry."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Democratic",
+      "partySystem": 4
+    },
+    {
+      "num": 29,
+      "name": "Warren G. Harding",
+      "years": "1921–1923",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Pro-business 'Return to Normalcy' Republican favoring lower federal taxes, reduced wartime spending, protective tariffs, and international naval arms limitation; his legacy was marred by post-humous cabinet scandals.",
+      "policies": [
+        {
+          "title": "Budget and Accounting Act & Revenue Act of 1921",
+          "description": "Created the Bureau of the Budget and General Accounting Office while cutting top wartime income-tax rates and repealing excess-profits taxes."
+        },
+        {
+          "title": "Washington Naval Conference Treaties (1921–1922)",
+          "description": "Convened major naval powers to establish binding battleship tonnage ratios and Pacific security agreements."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 30,
+      "name": "Calvin Coolidge",
+      "years": "1923–1929",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Small-government fiscal conservative who prioritized federal debt reduction, tax cuts, deregulation, and strict restraint on federal agricultural or economic subsidies.",
+      "policies": [
+        {
+          "title": "Revenue Acts of 1924 & 1926",
+          "description": "Worked with Treasury Secretary Andrew Mellon to cut top marginal income-tax rates from over 50% to 25% while running consistent federal budget surpluses."
+        },
+        {
+          "title": "McNary–Haugen Farm Bill Vetoes (1927–1928) & Indian Citizenship Act (1924)",
+          "description": "Twice vetoed federal farm price-support bills as unconstitutional market interference, and signed the law granting U.S. citizenship to all Native Americans."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 31,
+      "name": "Herbert Hoover",
+      "years": "1929–1933",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Associationalist Republican favoring voluntary business-government cooperation and local relief over direct federal welfare; expanded federal credit interventions during the Great Depression more than any predecessor, yet resisted direct federal dole programs.",
+      "policies": [
+        {
+          "title": "Smoot–Hawley Tariff Act (1930)",
+          "description": "Signed steep import duty increases over economists' warnings, triggering retaliatory foreign tariffs that deepened the global trade contraction."
+        },
+        {
+          "title": "Reconstruction Finance Corporation (1932)",
+          "description": "Created a major federal lending agency to stabilize failing banks, railroads, and state public-works projects during the Depression."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Republican",
+      "partySystem": 4
+    },
+    {
+      "num": 32,
+      "name": "Franklin D. Roosevelt",
+      "years": "1933–1945",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Architect of the New Deal coalition and Fifth Party System: redefined modern American liberalism around federal macroeconomic management, social insurance, labor rights, and global collective security.",
+      "policies": [
+        {
+          "title": "Social Security Act & Wagner Act (1935)",
+          "description": "Established federal old-age pensions, unemployment insurance, and statutory collective-bargaining protections under the National Labor Relations Board."
+        },
+        {
+          "title": "World War II Mobilization & Bretton Woods (1941–1945)",
+          "description": "Directed full-scale Allied wartime production via Lend-Lease and helped design the postwar international monetary and United Nations frameworks."
+        }
+      ],
+      "eraId": "era2",
+      "partyChartKey": "Democratic",
+      "partySystem": 5
+    },
+    {
+      "num": 33,
+      "name": "Harry S. Truman",
+      "years": "1945–1953",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "New Deal and 'Fair Deal' Democrat who combined domestic support for labor, civil rights, and social programs with bipartisan Cold War containment; Voteview DW-NOMINATE places him firmly within the mainstream mid-century Democratic economic coalition.",
+      "policies": [
+        {
+          "title": "Truman Doctrine & Marshall Plan (1947–1948)",
+          "description": "Committed U.S. aid to contain Soviet expansion in Europe and funded $13 billion in Western European postwar economic reconstruction."
+        },
+        {
+          "title": "Executive Order 9981 (1948)",
+          "description": "Ordered the racial desegregation of the U.S. Armed Forces, advancing federal civil-rights policy despite intense Southern Democratic resistance."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 5
+    },
+    {
+      "num": 34,
+      "name": "Dwight D. Eisenhower",
+      "years": "1953–1961",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "'Modern Republican' centrist who accepted the core New Deal safety net while emphasizing balanced budgets, fiscal moderation, and NATO deterrence; Voteview places him among the more moderate postwar Republicans on the primary economic dimension.",
+      "policies": [
+        {
+          "title": "Federal-Aid Highway Act of 1956",
+          "description": "Authorized the 41,000-mile Interstate Highway System, the largest public-works infrastructure program in U.S. history, funded via dedicated fuel taxes."
+        },
+        {
+          "title": "Little Rock Enforcement (1957) & Civil Rights Act of 1957",
+          "description": "Federalized the Arkansas National Guard to enforce school desegregation and signed the first federal civil-rights statute since Reconstruction."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 5
+    },
+    {
+      "num": 35,
+      "name": "John F. Kennedy",
+      "years": "1961–1963",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Cold War liberal Democrat ('New Frontier') pairing Keynesian growth-oriented tax cuts and space/science investment with firm anti-Communist diplomacy; Voteview situates him solidly in the Northern Democratic wing.",
+      "policies": [
+        {
+          "title": "Cuban Missile Crisis Resolution & Limited Test Ban Treaty (1962–1963)",
+          "description": "Used a naval quarantine and back-channel diplomacy to secure removal of Soviet missiles from Cuba, then signed the treaty banning atmospheric nuclear tests."
+        },
+        {
+          "title": "Trade Expansion Act (1962) & Civil Rights Bill Proposal (1963)",
+          "description": "Expanded presidential tariff-negotiating authority and introduced comprehensive public-accommodations civil-rights legislation enacted after his death."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 5
+    },
+    {
+      "num": 36,
+      "name": "Lyndon B. Johnson",
+      "years": "1963–1969",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Great Society liberal who dramatically expanded federal civil-rights enforcement, healthcare, and anti-poverty programs while escalating U.S. military involvement in Vietnam; Voteview reflects his shift from a moderate Southern senator to a strongly liberal domestic president.",
+      "policies": [
+        {
+          "title": "Civil Rights Act (1964) & Voting Rights Act (1965)",
+          "description": "Outlawed segregation in public accommodations and employment and empowered federal oversight to dismantle discriminatory voting barriers."
+        },
+        {
+          "title": "Medicare, Medicaid & War on Poverty (1964–1965)",
+          "description": "Created federal health insurance for seniors and low-income citizens alongside federal K–12 education funding (ESEA) and Head Start."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 5
+    },
+    {
+      "num": 37,
+      "name": "Richard Nixon",
+      "years": "1969–1974",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Pragmatic conservative Republican who pursued 'New Federalism' and law-and-order politics while signing sweeping environmental and regulatory statutes and realist foreign-policy breakthroughs; Voteview places him near the center of mid-century Republicanism.",
+      "policies": [
+        {
+          "title": "EPA Creation, Clean Air Act (1970) & Wage-Price Controls (1971)",
+          "description": "Established the Environmental Protection Agency, signed major environmental laws, and temporarily imposed federal wage-price freezes while ending dollar-gold convertibility."
+        },
+        {
+          "title": "Opening to China & SALT I Détente (1972)",
+          "description": "Normalized diplomatic engagement with Beijing and signed the first strategic nuclear arms limitation agreement with the Soviet Union."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 38,
+      "name": "Gerald Ford",
+      "years": "1974–1977",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Traditional Midwestern fiscal-conservative Republican who emphasized spending vetoes, early deregulation, and institutional healing after Watergate; Voteview places him squarely in the mainstream pre-Reagan GOP.",
+      "policies": [
+        {
+          "title": "Pardon of Richard Nixon & Fiscal Veto Record (1974–1976)",
+          "description": "Granted a full pardon to Nixon to close Watergate proceedings and issued 66 vetoes—largely targeting Democratic spending bills during stagflation."
+        },
+        {
+          "title": "Helsinki Accords (1975) & Energy Policy and Conservation Act (1975)",
+          "description": "Signed the European security and human-rights agreement with the Soviet bloc and established the Strategic Petroleum Reserve and CAFE fuel-economy standards."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 39,
+      "name": "Jimmy Carter",
+      "years": "1977–1981",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Moderate-reformist Southern Democrat combining human-rights diplomacy, energy conservation, and government-ethics reform with market deregulation and anti-inflation restraint; Voteview places him slightly closer to the center than Great Society liberals.",
+      "policies": [
+        {
+          "title": "Airline, Trucking & Rail Deregulation (1978–1980)",
+          "description": "Signed landmark bipartisan statutes dismantling decades of federal price and route controls across major U.S. transportation industries."
+        },
+        {
+          "title": "Camp David Accords (1978) & Department of Energy (1977)",
+          "description": "Brokered the historic peace framework between Egypt and Israel and consolidated federal energy programs under a new cabinet department."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 6
+    },
+    {
+      "num": 40,
+      "name": "Ronald Reagan",
+      "years": "1981–1989",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Transformative conservative Republican who consolidated the modern conservative coalition around supply-side tax cuts, deregulation, judicial originalism, and peace-through-strength defense; Voteview shows a clear rightward shift in the GOP's economic anchor.",
+      "policies": [
+        {
+          "title": "Economic Recovery Tax Act (1981) & Tax Reform Act (1986)",
+          "description": "Substantially lowered marginal federal income-tax rates, indexed brackets for inflation, and simplified the tax code in a bipartisan 1986 overhaul."
+        },
+        {
+          "title": "Defense Buildup & INF Nuclear Treaty (1981–1987)",
+          "description": "Expanded U.S. military modernization and negotiated the Intermediate-Range Nuclear Forces Treaty with Mikhail Gorbachev, eliminating an entire class of missiles."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 41,
+      "name": "George H. W. Bush",
+      "years": "1989–1993",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Pragmatic, institutionalist conservative Republican emphasizing multilateral foreign policy, deficit compromise, and market-based regulatory tools; Voteview places him slightly more moderate than Reagan within the late-20th-century GOP.",
+      "policies": [
+        {
+          "title": "Americans with Disabilities Act & Clean Air Act Amendments (1990)",
+          "description": "Signed landmark civil-rights protections for people with disabilities and a cap-and-trade acid-rain reduction framework."
+        },
+        {
+          "title": "Persian Gulf War Coalition & 1990 Budget Agreement",
+          "description": "Led a broad UN-backed coalition to expel Iraqi forces from Kuwait and signed a deficit-reduction package combining spending caps with revenue increases."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 42,
+      "name": "Bill Clinton",
+      "years": "1993–2001",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "'New Democrat' centrist who blended traditional Democratic priorities on education, healthcare, and targeted tax credits with fiscal deficit reduction, welfare reform, and global trade integration; Voteview places him near the center of modern Democratic presidents.",
+      "policies": [
+        {
+          "title": "NAFTA (1993) & Balanced Budget / Surplus Policies (1993–1997)",
+          "description": "Secured ratification of the North American Free Trade Agreement and signed deficit-reduction budgets that contributed to federal surpluses in FY 1998–2001."
+        },
+        {
+          "title": "Welfare Reform (PRWORA, 1996) & Family and Medical Leave Act (1993)",
+          "description": "Signed bipartisan legislation adding work requirements and time limits to federal cash assistance while guaranteeing unpaid job-protected family leave."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 6
+    },
+    {
+      "num": 43,
+      "name": "George W. Bush",
+      "years": "2001–2009",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "'Compassionate conservative' Republican combining broad tax cuts and deregulation with expanded federal education standards, a new Medicare drug benefit, and assertive post-9/11 national-security policy; Voteview places him firmly in the modern conservative GOP mainstream.",
+      "policies": [
+        {
+          "title": "EGTRRA/JGTRRA Tax Cuts (2001–2003) & Medicare Part D (2003)",
+          "description": "Enacted sweeping individual and investment tax reductions alongside the largest expansion of Medicare benefits since 1965 via private prescription-drug plans."
+        },
+        {
+          "title": "Post-9/11 Security Architecture & TARP (2001–2008)",
+          "description": "Created the Department of Homeland Security, authorized wars in Afghanistan and Iraq, and signed the 2008 Troubled Asset Relief Program to stabilize the financial system."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 44,
+      "name": "Barack Obama",
+      "years": "2009–2017",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Center-left institutionalist Democrat focused on healthcare expansion, financial re-regulation, clean-energy incentives, and multilateral diplomacy; Voteview places him squarely within the increasingly cohesive 21st-century Democratic Party.",
+      "policies": [
+        {
+          "title": "Affordable Care Act & Dodd–Frank Act (2010)",
+          "description": "Expanded health coverage via insurance exchanges, Medicaid expansion, and pre-existing condition protections, and overhauled federal financial-sector oversight."
+        },
+        {
+          "title": "American Recovery and Reinvestment Act (2009) & Paris Climate Agreement (2015)",
+          "description": "Signed an ~$800 billion fiscal stimulus package during the Great Recession and joined the international greenhouse-gas reduction accord."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 6
+    },
+    {
+      "num": 45,
+      "name": "Donald Trump (1st Term)",
+      "years": "2017–2021",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "National-populist Republican blending traditional GOP tax cuts, deregulation, and conservative judicial appointments with economic nationalism, protective tariffs, and stricter immigration controls—a distinct realignment within Voteview's modern party-sorting landscape.",
+      "policies": [
+        {
+          "title": "Tax Cuts and Jobs Act (2017) & Conservative Judicial Appointments",
+          "description": "Lowered the federal corporate tax rate from 35% to 21%, doubled the standard deduction, and appointed three Supreme Court justices and over 220 federal judges."
+        },
+        {
+          "title": "USMCA Trade Agreement, Tariffs & Operation Warp Speed (2018–2020)",
+          "description": "Replaced NAFTA with USMCA, imposed broad steel/aluminum and China tariffs, and launched the public-private COVID-19 vaccine development initiative."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    },
+    {
+      "num": 46,
+      "name": "Joe Biden",
+      "years": "2021–2025",
+      "party": "Democratic",
+      "badge": "democratic",
+      "profile": "Mainstream institutionalist Democrat who pivoted from his earlier Senate centrism toward larger-scale federal industrial policy, infrastructure investment, clean-energy subsidies, and traditional NATO/Indo-Pacific alliances; Voteview reflects the high ideological cohesion of the contemporary Democratic coalition.",
+      "policies": [
+        {
+          "title": "Bipartisan Infrastructure Law (2021) & CHIPS and Science Act (2022)",
+          "description": "Authorized major federal funding for roads, bridges, transit, broadband, and domestic semiconductor manufacturing and research."
+        },
+        {
+          "title": "Inflation Reduction Act (2022)",
+          "description": "Enacted large-scale clean-energy tax credits, Medicare prescription-drug price negotiation authority, and a 15% corporate minimum tax."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Democratic",
+      "partySystem": 6
+    },
+    {
+      "num": 47,
+      "name": "Donald Trump (2nd Term)",
+      "years": "2025–present",
+      "party": "Republican",
+      "badge": "republican",
+      "profile": "Second non-consecutive term advancing an assertive national-populist and deregulatory governing agenda—pairing reconciliation-based tax extensions and spending restraint with broad executive action on border enforcement, federal agency restructuring, and selective bipartisan permitting/energy-affordability deals.",
+      "policies": [
+        {
+          "title": "119th Congress Reconciliation Tax-and-Spending Package & Executive Orders (2025–2026)",
+          "description": "Enacted a major reconciliation package combining tax-cut extensions, children's savings accounts, tax relief on tips and overtime, and mandatory spending cuts, alongside extensive executive orders on border enforcement and federal deregulation (White House releases, Dec. 2026)."
+        },
+        {
+          "title": "Bipartisan American Affordability and Jobs Act of 2026 (Signed Dec. 3, 2026)",
+          "description": "Signed bipartisan legislation revising federal NEPA environmental permitting timelines to accelerate infrastructure and energy projects while barring utilities from passing data-center power-infrastructure costs onto regular residential and commercial ratepayers (Ballotpedia News, Dec. 17, 2026)."
+        }
+      ],
+      "eraId": "era3",
+      "partyChartKey": "Republican",
+      "partySystem": 6
+    }
+  ],
+  "partySystems": [
+    {
+      "era": "First Party System",
+      "years": "1789–1824",
+      "parties": "Federalists vs. Democratic-Republicans",
+      "divides": "National bank, federal assumption of debt, strict vs. broad constitutional interpretation, Britain vs. France alignment.",
+      "presidencies": "#1 Washington – #5 Monroe (transition: #6 J.Q. Adams)"
+    },
+    {
+      "era": "Second Party System",
+      "years": "1828–1854",
+      "parties": "Democrats vs. Whigs",
+      "divides": "Jacksonian populism, executive authority vs. legislative supremacy, national banking, protective tariffs, internal improvements, westward expansion.",
+      "presidencies": "#7 Jackson – #14 Pierce"
+    },
+    {
+      "era": "Third Party System",
+      "years": "1854–1896",
+      "parties": "Republicans vs. Democrats",
+      "divides": "Slavery expansion, Civil War & Union preservation, Reconstruction civil rights, industrial protective tariffs, gold standard vs. free silver.",
+      "presidencies": "#15 Buchanan – #24 Cleveland (2nd)"
+    },
+    {
+      "era": "Fourth Party System",
+      "years": "1896–1932",
+      "parties": "Republicans (Dominant) vs. Democrats",
+      "divides": "Industrial monopolies & antitrust regulation, Progressive-era reforms, central banking, tariff policy, monetary stability, overseas role.",
+      "presidencies": "#25 McKinley – #31 Hoover"
+    },
+    {
+      "era": "Fifth Party System",
+      "years": "1932–1968",
+      "parties": "New Deal Democrats vs. Republicans",
+      "divides": "Federal social safety net (Social Security, Medicare), Keynesian economic intervention, organized labor, Cold War containment, civil rights.",
+      "presidencies": "#32 F.D. Roosevelt – #36 L.B. Johnson"
+    },
+    {
+      "era": "Sixth Party System",
+      "years": "1968–Present",
+      "parties": "Ideologically Sorted Republicans vs. Democrats",
+      "divides": "Scope of taxation, regulation & welfare state, judicial philosophy, social/cultural alignment, trade policy, immigration & industrial strategy.",
+      "presidencies": "#37 Nixon – #47 Trump (2nd)"
+    }
+  ],
+  "eras": [
+    {
+      "id": "era1",
+      "title": "Era I: Early Republic to the Civil War",
+      "subtitle": "Presidencies #1–16 (1789–1865)",
+      "context": "Encompasses the First and Second Party Systems and the breakdown of sectional compromise leading into the Civil War. Core political divisions revolved around constitutional interpretation, the national bank, tariffs, federal internal improvements, territorial expansion, and—above all by the 1850s—the future of slavery in the territories."
+    },
+    {
+      "id": "era2",
+      "title": "Era II: Reconstruction to the New Deal",
+      "subtitle": "Presidencies #17–32 (1865–1945)",
+      "context": "Spans the Third, Fourth, and early Fifth Party Systems. Politics shifted from Reconstruction civil rights and Gilded Age patronage/currency battles to Progressive-era antitrust and regulatory reform, 1920s fiscal conservatism, and Franklin D. Roosevelt's New Deal realignment."
+    },
+    {
+      "id": "era3",
+      "title": "Era III: Post-War Era to the Present",
+      "subtitle": "Presidencies #33–47 (1945–2026)",
+      "context": "Covers the mature Fifth Party System and the Sixth Party System (1968–present). As mid-century Southern civil-rights cross-pressures receded, Voteview DW-NOMINATE data document ideological sorting toward more distinct national party platforms."
+    }
+  ],
+  "partyCounts": {
+    "Republican": 20,
+    "Democratic": 16,
+    "Democratic-Republican": 4,
+    "Whig": 4,
+    "Nonpartisan / National Union": 2,
+    "Federalist": 1
+  },
+  "eraPartyComposition": {
+    "era1": {
+      "Nonpartisan / National Union": 1,
+      "Federalist": 1,
+      "Democratic-Republican": 4,
+      "Democratic": 5,
+      "Whig": 4,
+      "Republican": 1
+    },
+    "era2": {
+      "Nonpartisan / National Union": 1,
+      "Republican": 11,
+      "Democratic": 4
+    },
+    "era3": {
+      "Democratic": 7,
+      "Republican": 8
+    }
+  }
+}

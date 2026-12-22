@@ -44,6 +44,10 @@ export default function DebateOnePagersPage() {
             <Link href="/committees" className="text-accent font-semibold hover:underline">
               committee roster
             </Link>
+            . For a nonpartisan timeline of all 47 U.S. presidencies, see the{' '}
+            <Link href="/presidents" className="text-accent font-semibold hover:underline">
+              presidencies reference
+            </Link>
             .
           </p>
         </header>
