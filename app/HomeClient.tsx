@@ -15,6 +15,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import Link from 'next/link';
+import { Landmark } from 'lucide-react';
 import { DebateOnePagerButton } from '@/components/debate-onepager-button';
 import { WhoHoldsTheGavel } from '@/components/committees/who-holds-the-gavel';
 import { HomeDesktopNav, HomeMobileNav } from '@/components/home-menu';
@@ -128,6 +129,30 @@ export function HomeClient() {
       </section>
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <Link
+          href="/presidents"
+          className="mb-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-border parchment-surface p-5 shadow-md hover:border-primary/40 hover:shadow-lg transition-all group"
+        >
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+            <Landmark className="size-6" aria-hidden />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
+              New civic reference
+            </p>
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-foreground mt-1">
+              U.S. Presidencies (1789–2026)
+            </h2>
+            <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
+              All 47 administrations with searchable filters, party-system charts, and a printable PDF—
+              no rankings, nonpartisan methodology.
+            </p>
+          </div>
+          <span className="text-sm font-semibold text-accent shrink-0 group-hover:underline">
+            Explore →
+          </span>
+        </Link>
+
         {/* Topic card grid */}
         <section id="topics-grid" className="scroll-mt-6" aria-labelledby="topics-heading">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between mb-6">

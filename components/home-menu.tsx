@@ -8,6 +8,7 @@ import {
   GraduationCap,
   List,
   Menu,
+  Landmark,
   Mic,
   Smartphone,
   Sparkles,
@@ -103,6 +104,12 @@ export function SiteMenu({
           <Link href="/debate-onepagers">
             <FileText className="size-4" aria-hidden />
             Debate One-Pagers
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link href="/presidents">
+            <Landmark className="size-4" aria-hidden />
+            U.S. Presidencies
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild>
