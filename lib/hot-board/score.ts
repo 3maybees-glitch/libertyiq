@@ -48,13 +48,11 @@ export function rankCandidates(candidates: HotBoardCandidate[]): RankedCandidate
 
 export function sortRanked(
   ranked: RankedCandidate[],
-  mode: 'heat' | 'libertyIq' | 'odds',
+  mode: 'heat' | 'libertyIq',
 ): RankedCandidate[] {
   const copy = [...ranked]
   if (mode === 'libertyIq') {
     copy.sort((a, b) => b.libertyIq - a.libertyIq || b.heat - a.heat)
-  } else if (mode === 'odds') {
-    copy.sort((a, b) => b.kalshiNomineePct - a.kalshiNomineePct || b.heat - a.heat)
   } else {
     copy.sort((a, b) => a.rank - b.rank)
   }

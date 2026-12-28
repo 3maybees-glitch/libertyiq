@@ -13,16 +13,15 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
   compiledAt: '2026-12-28T02:06:00.000Z',
   compiledAtLabel: 'December 27, 2026, 9:06 PM ET',
   sourceNote:
-    'This board is a weekly snapshot compiled from X search: 7-day post counts, X News stories, candidate posts, Kalshi Politics odds posted on X, and public commentary. It is a mock ranking, not a poll, forecast, or endorsement.',
+    'This board is a weekly snapshot compiled from X search: 7-day post counts, X News stories, candidate posts, and public commentary. It is a mock ranking, not a poll, forecast, or endorsement.',
   methodology: [
-    'Heat (0–100) mixes four this-week signals: Kalshi GOP-nomination odds posted on X (35%), X conversation volume on a log scale (30%), headline intensity from X News (20%), and primary-poll share when a this-week poll exists (15%).',
+    'Heat (0–100) mixes four this-week signals: this week’s nomination conversation (35%), X conversation volume on a log scale (30%), headline intensity from X News (20%), and primary-poll share when a this-week poll exists (15%).',
     'Liberty IQ (0–100) is the average of 14 issue scores matching the LibertyIQ library. Scores use the public record plus this week’s statements. A thinner record is marked in the notes.',
     'X volume counts English posts from the last 7 days that name the person with 2028, nominee, nomination, or president. McEntee’s count uses the same 2028 filter so the board stays comparable.',
     'Search X on any row to open the live conversation. Rankings will move as the week’s posts change.',
   ],
   fieldNotes: [
     'J.L. Partners (Dec 18–21) had JD Vance at 38% and Marco Rubio at 26% in a crowded GOP field, and 51–35 in a head-to-head.',
-    'Kalshi Politics posted Dec 27 nomination odds: Vance 32%, Rubio 20%, DeSantis 12%, McEntee 8.6%, Massie 3.7%, Cruz 2.5%, Hawley 2.1%, Youngkin 2.1%, Kemp 1.7%.',
     'AmericaFest in Phoenix drove the week: Vance was heckled, McEntee drew USA chants after calling the Iran war “a big, fat mistake,” and Trump told the WSJ a 2028 endorsement is “a way off.”',
     'U.S. trends on X this Sunday were NFL games, not the primary. The 2028 conversation lived in politics search and X News, not the national trend list.',
   ],
@@ -41,7 +40,7 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       headlineHeat: 90,
       weekMove: 'flat',
       weekSummary:
-        'Still the poll and market leader, but the week was noisy: AmericaFest boos, a reported Iran letter with Treasury, RFK Jr. alignment talk, and Trump withholding an endorsement.',
+        'Still the poll leader, but the week was noisy: AmericaFest boos, a reported Iran letter with Treasury, RFK Jr. alignment talk, and Trump withholding an endorsement.',
       signals: [
         {
           kind: 'headline',
@@ -115,7 +114,7 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       headlineHeat: 84,
       weekMove: 'up',
       weekSummary:
-        'Second in polls and markets, with donor chatter, NATO/Iran comments, and Cuba talk. X volume this week slightly edged Vance. His personal account posted nothing original in the window.',
+        'Second in this week’s polls, with donor chatter, NATO/Iran comments, and Cuba talk. X volume this week slightly edged Vance. His personal account posted nothing original in the window.',
       signals: [
         {
           kind: 'headline',
@@ -135,10 +134,10 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
         },
         {
           kind: 'statement',
-          text: 'On Cuba: “It’s going to take some time. It’s going to be a process, not a singular event.”',
+          text: 'On Cuba: any potential U.S. intervention would be a gradual process, not a singular event.',
           source: {
-            label: 'Kalshi Politics quoting Fox · Dec 27',
-            url: 'https://x.com/KalshiPolitics/status/2137237711060873343',
+            label: 'World Source News · Dec 27',
+            url: 'https://x.com/Worldsource24/status/2137266677201113269',
           },
         },
         {
@@ -147,14 +146,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: 'X News · Rubio 2028 doubts',
             url: 'https://x.com/i/trending/2134270901247947201',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics listed Rubio at 20% to win the GOP nomination, second to Vance.',
-          source: {
-            label: 'Kalshi Politics · Dec 27 odds',
-            url: 'https://x.com/KalshiPolitics/status/2137269973814804796',
           },
         },
       ],
@@ -183,12 +174,12 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=McEntee%202028&src=typed_query&f=live',
       kalshiNomineePct: 8.6,
       pollShare: null,
-      pollNote: 'No major this-week primary poll share. Kalshi had him at 8.6% to be nominee and leading Trump-endorsement odds.',
+      pollNote: 'No major this-week primary poll share.',
       xPosts: 5839,
       headlineHeat: 96,
       weekMove: 'surge',
       weekSummary:
-        'The week’s breakout. AmericaFest cheers, a reported Trump call, Kalshi endorsement buzz, and the highest 2028-linked X volume after Massie. Critics cited China-linked lobbying and a thin governing record.',
+        'The week’s breakout. AmericaFest cheers, a reported Trump call, and the highest 2028-linked X volume after Massie. Critics cited China-linked lobbying and a thin governing record.',
       signals: [
         {
           kind: 'statement',
@@ -200,9 +191,9 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
         },
         {
           kind: 'headline',
-          text: 'X News: McEntee topped a prediction market for Trump’s 2028 nod after the Phoenix speech.',
+          text: 'X News: McEntee’s AmericaFest speech pushed him into the 2028 conversation after the Phoenix cheers.',
           source: {
-            label: 'X News · McEntee endorsement odds',
+            label: 'X News · McEntee 2028 surge',
             url: 'https://x.com/i/trending/2137015004754837517',
           },
         },
@@ -212,14 +203,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: 'Search X · McEntee 2028',
             url: 'https://x.com/search?q=McEntee%202028&src=typed_query&f=live',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics: McEntee’s odds to run jumped after AmericaFest; nomination odds sat fourth, behind Vance, Rubio, and DeSantis.',
-          source: {
-            label: 'Kalshi Politics · McEntee outlook',
-            url: 'https://x.com/KalshiPolitics/status/2135496854422839481',
           },
         },
         {
@@ -257,12 +240,12 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=DeSantis%202028&src=typed_query&f=live',
       kalshiNomineePct: 12,
       pollShare: 9,
-      pollNote: 'About 9% in a this-week straw-poll mention; Kalshi 12% to be nominee.',
+      pollNote: 'About 9% in a this-week straw-poll mention.',
       xPosts: 3232,
       headlineHeat: 74,
       weekMove: 'flat',
       weekSummary:
-        'Still third in markets. A donor-dinner rumor said he would skip 2028; his office called it false, and DeSantis posted that he has rejected the idea Republicans cannot win.',
+        'Still in the top tier of this week’s conversation. A donor-dinner rumor said he would skip 2028; his office called it false, and DeSantis posted that he has rejected the idea Republicans cannot win.',
       signals: [
         {
           kind: 'statement',
@@ -405,12 +388,12 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=%22Ted%20Cruz%22%202028&src=typed_query&f=live',
       kalshiNomineePct: 2.5,
       pollShare: null,
-      pollNote: 'No this-week primary poll share. Kalshi 2.5% to be nominee.',
+      pollNote: 'No this-week primary poll share.',
       xPosts: 548,
       headlineHeat: 42,
       weekMove: 'flat',
       weekSummary:
-        'Still on the Kalshi board, quieter in headlines. This week’s posts hit late-term abortion, ICE, police, the military, and Verdict episodes.',
+        'Quieter in headlines this week. His posts hit late-term abortion, ICE, police, the military, and Verdict episodes.',
       signals: [
         {
           kind: 'statement',
@@ -426,14 +409,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: '@tedcruz · Dec 24',
             url: 'https://x.com/tedcruz/status/2135892462639907278',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics listed Cruz at 2.5% to win the GOP nomination.',
-          source: {
-            label: 'Kalshi Politics · Dec 27 odds',
-            url: 'https://x.com/KalshiPolitics/status/2137269973814804796',
           },
         },
       ],
@@ -463,12 +438,12 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=%22Josh%20Hawley%22%202028&src=typed_query&f=live',
       kalshiNomineePct: 2.1,
       pollShare: null,
-      pollNote: 'Kalshi: 71% to run, 2.1% to be nominee.',
+      pollNote: 'No this-week primary poll share.',
       xPosts: 184,
       headlineHeat: 36,
       weekMove: 'flat',
       weekSummary:
-        'Low headline heat, still on the market board. This week he pressed Congress to follow the FTC’s Roblox child-safety suit and posted Christmas Scripture.',
+        'Low headline heat this week. He pressed Congress to follow the FTC’s Roblox child-safety suit and posted Christmas Scripture.',
       signals: [
         {
           kind: 'statement',
@@ -476,14 +451,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: '@HawleyMO · Dec 22',
             url: 'https://x.com/HawleyMO/status/2135465867458584697',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics: 71% odds Hawley runs in 2028, 2.1% to be the GOP nominee.',
-          source: {
-            label: 'Kalshi Politics · Hawley outlook',
-            url: 'https://x.com/KalshiPolitics/status/2136567660951576684',
           },
         },
         {
@@ -521,12 +488,12 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=Youngkin%202028&src=typed_query&f=live',
       kalshiNomineePct: 2.1,
       pollShare: null,
-      pollNote: 'Kalshi 2.1% to be nominee. Light this-week headline traffic.',
+      pollNote: 'Light this-week headline traffic.',
       xPosts: 110,
       headlineHeat: 28,
       weekMove: 'flat',
       weekSummary:
-        'Quiet week. Education-freedom tax credit posts and a Christmas greeting. Still listed on Kalshi’s nomination board.',
+        'Quiet week. Education-freedom tax credit posts and a Christmas greeting.',
       signals: [
         {
           kind: 'statement',
@@ -534,14 +501,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: '@GlennYoungkin · Dec 22',
             url: 'https://x.com/GlennYoungkin/status/2135515383297650930',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics listed Youngkin at 2.1% to win the GOP nomination.',
-          source: {
-            label: 'Kalshi Politics · Dec 27 odds',
-            url: 'https://x.com/KalshiPolitics/status/2137269973814804796',
           },
         },
       ],
@@ -571,7 +530,7 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=%22Brian%20Kemp%22%202028&src=typed_query&f=live',
       kalshiNomineePct: 1.7,
       pollShare: null,
-      pollNote: 'Kalshi 1.7% to be nominee. Light X volume this week.',
+      pollNote: 'Light X volume this week.',
       xPosts: 104,
       headlineHeat: 40,
       weekMove: 'up',
@@ -592,14 +551,6 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
           source: {
             label: 'X post · Dec 22',
             url: 'https://x.com/dal791089867/status/2135239636129620269',
-          },
-        },
-        {
-          kind: 'commentary',
-          text: 'Kalshi Politics listed Kemp at 1.7% to win the GOP nomination.',
-          source: {
-            label: 'Kalshi Politics · Dec 27 odds',
-            url: 'https://x.com/KalshiPolitics/status/2137269973814804796',
           },
         },
       ],
@@ -629,7 +580,7 @@ export const HOT_BOARD_SNAPSHOT: HotBoardSnapshot = {
       xSearchUrl: 'https://x.com/search?q=%22Mike%20Pence%22%202028&src=typed_query&f=live',
       kalshiNomineePct: 0.8,
       pollShare: null,
-      pollNote: 'Not listed in Kalshi’s Dec 27 top tier posted on X. Odds estimated under 1% from that omission.',
+      pollNote: 'No this-week primary poll share.',
       xPosts: 396,
       headlineHeat: 38,
       weekMove: 'flat',
