@@ -8,6 +8,7 @@ import {
   GraduationCap,
   List,
   Menu,
+  Flame,
   Landmark,
   Mic,
   Smartphone,
@@ -110,6 +111,12 @@ export function SiteMenu({
           <Link href="/presidents">
             <Landmark className="size-4" aria-hidden />
             U.S. Presidencies
+          </Link>
+        </DropdownMenuItem>
+        <DropdownMenuItem asChild>
+          <Link href="/hot-board">
+            <Flame className="size-4" aria-hidden />
+            Presidential Hot Board
           </Link>
         </DropdownMenuItem>
         <DropdownMenuItem asChild>

@@ -15,7 +15,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import Link from 'next/link';
-import { Landmark } from 'lucide-react';
+import { Flame, Landmark } from 'lucide-react';
 import { DebateOnePagerButton } from '@/components/debate-onepager-button';
 import { WhoHoldsTheGavel } from '@/components/committees/who-holds-the-gavel';
 import { HomeDesktopNav, HomeMobileNav } from '@/components/home-menu';
@@ -129,6 +129,30 @@ export function HomeClient() {
       </section>
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8">
+        <Link
+          href="/hot-board"
+          className="mb-4 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-border parchment-surface p-5 shadow-md hover:border-primary/40 hover:shadow-lg transition-all group"
+        >
+          <span className="flex size-12 shrink-0 items-center justify-center rounded-xl bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
+            <Flame className="size-6" aria-hidden />
+          </span>
+          <div className="min-w-0 flex-1">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-primary">
+              Weekly X board
+            </p>
+            <h2 className="font-serif text-xl sm:text-2xl font-bold text-foreground mt-1">
+              Presidential Hot Board
+            </h2>
+            <p className="mt-1 text-sm text-muted-foreground leading-relaxed">
+              Mock ranking of projected 2028 GOP nominees from this week’s X trends, headlines,
+              statements, and commentary — plus a Liberty IQ score for each name.
+            </p>
+          </div>
+          <span className="text-sm font-semibold text-accent shrink-0 group-hover:underline">
+            Open board →
+          </span>
+        </Link>
+
         <Link
           href="/presidents"
           className="mb-10 flex flex-col sm:flex-row sm:items-center gap-4 rounded-2xl border border-border parchment-surface p-5 shadow-md hover:border-primary/40 hover:shadow-lg transition-all group"

@@ -198,6 +198,26 @@
   color: var(--card-foreground);
 }
 
+/* Presidential Hot Board — brass tote on ink, not a generic dashboard */
+.hot-board-tote {
+  background:
+    linear-gradient(180deg, rgba(196, 161, 90, 0.08) 0%, transparent 28%),
+    repeating-linear-gradient(
+      90deg,
+      #1a140c 0px,
+      #1a140c 11px,
+      #1d170e 11px,
+      #1d170e 12px
+    );
+  color: #f3ead7;
+}
+
+.hot-board-leader {
+  background:
+    radial-gradient(ellipse 80% 80% at 100% 0%, rgba(178, 34, 52, 0.35), transparent 55%),
+    #1a140c;
+}
+
 /* Committee roster — majority crimson rail, minority indigo rail */
 .committee-rail-majority {
   box-shadow: inset 4px 0 0 #b22234;
