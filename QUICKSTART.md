@@ -42,6 +42,7 @@ Visit `http://localhost:3000` in your browser.
 | `/quiz/[topicId]` | Take a quiz (easy free; medium/hard need Core) |
 | `/speaking-trainer` | Public speaking practice (**Core**) |
 | `/committees` | 119th Congress committee roster + issue map |
+| `/hot-board` | Weekly 2028 GOP Presidential Hot Board from X |
 | `/pricing` | Free / Core / Lifetime checkout |
 
 ## Data Storage

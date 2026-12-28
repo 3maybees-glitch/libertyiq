@@ -23,6 +23,7 @@ const nextConfig = {
       { source: '/library', destination: '/', permanent: true },
       // Quiz dashboard.
       { source: '/quiz', destination: '/libertyiq', permanent: true },
+      { source: '/presidential-hot-board', destination: '/hot-board', permanent: true },
     ]
   },
 }

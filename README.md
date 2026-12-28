@@ -12,6 +12,7 @@ A [Next.js](https://nextjs.org) conservative worldviews library and quiz app. Br
 - **Quizzes** (`/quiz/[topicId]`) — easy, medium, and hard levels per topic
 - **Speaking trainer** (`/speaking-trainer`) — browser-based speech practice with filler-word analysis
 - **Committees** (`/committees`) — 119th Congress roster by member, committee, or LibertyIQ issue
+- **Presidential Hot Board** (`/hot-board`) — weekly mock ranking of projected 2028 GOP nominees from X, with Liberty IQ scores
 - **Installable PWA** — Add to Home Screen; library and quizzes cache for offline use after first visit
 
 Progress is stored locally in your browser (`localStorage`). Paid passes use Stripe Checkout in one-time payment mode.
