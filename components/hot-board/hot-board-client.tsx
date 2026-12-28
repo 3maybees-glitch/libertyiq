@@ -20,7 +20,7 @@ import { cn } from '@/lib/utils'
 const PATRIOTIC_BAR =
   'linear-gradient(to right, #B22234 33%, #FFFFFF 33%, #FFFFFF 66%, #3C3B6E 66%)'
 
-type SortMode = 'heat' | 'libertyIq' | 'odds'
+type SortMode = 'heat' | 'libertyIq'
 
 function MoveIcon({ move }: { move: RankedCandidate['weekMove'] }) {
   if (move === 'surge' || move === 'up') {
@@ -94,7 +94,7 @@ export function HotBoardClient() {
               </p>
               <p className="mt-1 font-serif text-2xl font-bold text-[#f7f1e4]">{leader.name}</p>
               <p className="mt-1 text-sm text-[#f7f1e4]/80">
-                Heat {leader.heat} · Liberty IQ {leader.libertyIq} · Kalshi {leader.kalshiNomineePct}%
+                Heat {leader.heat} · Liberty IQ {leader.libertyIq}
               </p>
             </div>
           ) : null}
@@ -104,7 +104,7 @@ export function HotBoardClient() {
           <div className="flex flex-col gap-3 border-b border-[#8a7040]/40 px-4 py-4 sm:flex-row sm:items-center sm:justify-between sm:px-5">
             <div>
               <p className="text-[11px] font-semibold uppercase tracking-[0.22em] text-[#e8c97a]">
-                2028 GOP tote
+                2028 GOP board
               </p>
               <p className="text-sm text-[#f3ead7]/75">
                 Compiled {HOT_BOARD_SNAPSHOT.compiledAtLabel} from X search
@@ -115,7 +115,6 @@ export function HotBoardClient() {
                 [
                   ['heat', 'Heat'],
                   ['libertyIq', 'Liberty IQ'],
-                  ['odds', 'Market odds'],
                 ] as const
               ).map(([mode, label]) => (
                 <Button
@@ -137,12 +136,11 @@ export function HotBoardClient() {
             </div>
           </div>
 
-          <div className="hidden grid-cols-[3.5rem_1fr_5.5rem_6.5rem_5.5rem_5rem] gap-3 px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#e8c97a]/80 md:grid">
+          <div className="hidden grid-cols-[3.5rem_1fr_5.5rem_6.5rem_5rem] gap-3 px-5 py-2 text-[11px] font-semibold uppercase tracking-[0.16em] text-[#e8c97a]/80 md:grid">
             <span>Rank</span>
             <span>Nominee</span>
             <span className="text-right">Heat</span>
             <span className="text-right">Liberty IQ</span>
-            <span className="text-right">Odds</span>
             <span className="text-right">X posts</span>
           </div>
 
@@ -156,7 +154,7 @@ export function HotBoardClient() {
                     type="button"
                     onClick={() => selectCandidate(candidate.id)}
                     className={cn(
-                      'grid w-full grid-cols-[3rem_1fr] gap-3 px-4 py-3 text-left transition-colors md:grid-cols-[3.5rem_1fr_5.5rem_6.5rem_5.5rem_5rem] md:items-center md:px-5',
+                      'grid w-full grid-cols-[3rem_1fr] gap-3 px-4 py-3 text-left transition-colors md:grid-cols-[3.5rem_1fr_5.5rem_6.5rem_5rem] md:items-center md:px-5',
                       active ? 'bg-[#c4a15a]/15' : 'hover:bg-white/5',
                     )}
                   >
@@ -184,7 +182,6 @@ export function HotBoardClient() {
                       <span className="mt-2 flex flex-wrap gap-3 text-xs text-[#f3ead7]/80 md:hidden">
                         <span>Heat {candidate.heat}</span>
                         <span>Liberty IQ {candidate.libertyIq}</span>
-                        <span>Odds {candidate.kalshiNomineePct}%</span>
                         <span>{formatPosts(candidate.xPosts)} posts</span>
                       </span>
                     </span>
@@ -193,9 +190,6 @@ export function HotBoardClient() {
                     </span>
                     <span className="hidden text-right font-mono text-xl font-bold tabular-nums text-[#f7f1e4] md:block">
                       {candidate.libertyIq}
-                    </span>
-                    <span className="hidden text-right font-mono text-sm tabular-nums text-[#f3ead7]/85 md:block">
-                      {candidate.kalshiNomineePct}%
                     </span>
                     <span className="hidden text-right font-mono text-sm tabular-nums text-[#f3ead7]/85 md:block">
                       {formatPosts(candidate.xPosts)}
